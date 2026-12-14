@@ -21,8 +21,8 @@ He had been in charge of the [Executive Advisor to the Government CIO](https://c
 GnuPG Key Fingerprint = B8D3 0D3A 8040 7A47 0F0C E5EE 6BD0 2383 6113 F47E
 ```
 
-- [Kunio Akashi](https://akashi.jpcert.cc/){: target="_blank" } (Associate Professor)
-- Yi Wei (Associate Professor)
+- [Kunio Akashi](https://akashi.jpcert.cc/){: target="_blank" } (Assistant Professor)
+- Yi Wei (Assistant Professor)
 - Takuji Iimura (Researcher)
 - Mikako Tokuyama (Secretary)
 
